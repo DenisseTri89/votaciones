@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Gradiente negro -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#FF000000"
+                android:endColor="#AA000000"
+                android:angle="270"/>
+        </shape>
+    </item>
+
+    <!-- Cortinas rojas laterales -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#B71C1C"
+                android:endColor="#7F0000"
+                android:angle="0"/>
+        </shape>
+    </item>
+
+    <!-- Foco de luz central -->
+    <item>
+        <shape android:shape="oval">
+            <gradient
+                android:startColor="#33FFD700"
+                android:centerColor="#22FFD700"
+                android:endColor="#00FFD700"
+                android:gradientRadius="300"
+                android:type="radial"/>
+        </shape>
+    </item>
+
+    <!-- Brillo dorado superior -->
+    <item android:top="0dp" android:bottom="200dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#33FFD700"
+                android:endColor="#00FFD700"
+                android:angle="270"/>
+        </shape>
+    </item>
+
+    <!-- Líneas horizontales tipo cortina -->
+    <item>
+        <shape android:shape="rectangle">
+            <size android:height="3dp"/>
+            <solid android:color="#33000000"/>
+        </shape>
+    </item>
+
+</layer-list>

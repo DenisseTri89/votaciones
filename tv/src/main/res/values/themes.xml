@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.Votaciones1" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Colores principales estilo cine -->
+        <item name="colorPrimary">@color/red_cinema</item>
+        <item name="colorPrimaryDark">@color/dark_red_cinema</item>
+        <item name="colorAccent">@color/gold_cinema</item>
+
+        <!-- Texto en claro para contrastar con fondo oscuro -->
+        <item name="android:textColorPrimary">@color/white</item>
+    </style>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <color name="red_cinema">#B71C1C</color>
+    <color name="dark_red_cinema">#7F0000</color>
+    <color name="gold_cinema">#FFD700</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black_overlay">#AA000000</color>
+</resources>

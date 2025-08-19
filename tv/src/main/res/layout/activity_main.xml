@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Fondo cinematográfico deluxe -->
+    <ImageView
+        android:id="@+id/bgImage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/bg_cinema" />
+
+    <!-- Contenedor central -->
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:padding="32dp"
+        android:gravity="center_horizontal"
+        android:background="@color/black_overlay">
+
+        <!-- Título superior -->
+        <TextView
+            android:id="@+id/titleTV"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🎬 Vota por tu película favorita"
+            android:textColor="@color/gold_cinema"
+            android:textSize="36sp"
+            android:textStyle="bold"
+            android:shadowColor="#000000"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="4"
+            android:layout_marginBottom="32dp" />
+
+        <!-- Película 1 -->
+        <TextView
+            android:id="@+id/txtPadrino"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/gold_cinema"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+        <LinearLayout
+            android:layout_width="450dp"
+            android:layout_height="28dp"
+            android:orientation="horizontal"
+            android:layout_marginBottom="24dp">
+            <ProgressBar
+                android:id="@+id/progressPadrino"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:progressTint="@color/red_cinema" />
+            <TextView
+                android:id="@+id/percentPadrino"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:textColor="@color/gold_cinema"
+                android:gravity="center_vertical|end"
+                android:paddingLeft="8dp"/>
+        </LinearLayout>
+
+        <!-- Película 2 -->
+        <TextView
+            android:id="@+id/txtTitanic"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/gold_cinema"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+        <LinearLayout
+            android:layout_width="450dp"
+            android:layout_height="28dp"
+            android:orientation="horizontal"
+            android:layout_marginBottom="24dp">
+            <ProgressBar
+                android:id="@+id/progressTitanic"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:progressTint="@color/red_cinema" />
+            <TextView
+                android:id="@+id/percentTitanic"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:textColor="@color/gold_cinema"
+                android:gravity="center_vertical|end"
+                android:paddingLeft="8dp"/>
+        </LinearLayout>
+
+        <!-- Película 3 -->
+        <TextView
+            android:id="@+id/txtInception"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/gold_cinema"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+        <LinearLayout
+            android:layout_width="450dp"
+            android:layout_height="28dp"
+            android:orientation="horizontal">
+            <ProgressBar
+                android:id="@+id/progressInception"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:progressTint="@color/red_cinema" />
+            <TextView
+                android:id="@+id/percentInception"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:textColor="@color/gold_cinema"
+                android:gravity="center_vertical|end"
+                android:paddingLeft="8dp"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</RelativeLayout>
